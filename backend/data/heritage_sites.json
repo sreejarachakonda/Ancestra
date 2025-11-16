@@ -1,0 +1,227 @@
+[
+  {
+    "id": "taj-mahal",
+    "name": "Taj Mahal",
+    "location": "Agra, Uttar Pradesh",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Taj_Mahal_%28Edited%29.jpeg/800px-Taj_Mahal_%28Edited%29.jpeg",
+    "description": "The Taj Mahal is an ivory-white marble mausoleum on the right bank of the Yamuna river in the Indian city of Agra. It was commissioned in 1632 by the Mughal emperor Shah Jahan to house the tomb of his favourite wife, Mumtaz Mahal.",
+    "historical_facts": [
+      "Built between 1632-1653",
+      "Designed by Ustad Ahmad Lahauri",
+      "UNESCO World Heritage Site since 1983",
+      "One of the Seven Wonders of the World",
+      "Built in memory of Mumtaz Mahal"
+    ],
+    "vr_available": true,
+    "category": "Mausoleum"
+  },
+  {
+    "id": "charminar",
+    "name": "Charminar",
+    "location": "Hyderabad, Telangana",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Charminar-Hyderabad.jpg/800px-Charminar-Hyderabad.jpg",
+    "description": "The Charminar is a monument and mosque located in Hyderabad, Telangana, India. The landmark has become known globally as a symbol of Hyderabad and is listed among the most recognized structures in India.",
+    "historical_facts": [
+      "Built in 1591 by Muhammad Quli Qutb Shah",
+      "Four minarets symbolize the first four caliphs of Islam",
+      "Built to commemorate the end of a plague",
+      "Hyderabad's most famous landmark",
+      "Indo-Islamic architecture style"
+    ],
+    "vr_available": true,
+    "category": "Monument"
+  },
+  {
+    "id": "red-fort",
+    "name": "Red Fort",
+    "location": "Delhi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Red_Fort%2C_Delhi.jpg/800px-The_Red_Fort%2C_Delhi.jpg",
+    "description": "The Red Fort is a historic fort in the city of Delhi in India that served as the main residence of the Mughal Emperors. Emperor Shah Jahan commissioned construction of the Red Fort on 12 May 1638.",
+    "historical_facts": [
+      "Built in 1639-1648",
+      "UNESCO World Heritage Site",
+      "Prime Minister hoists the Indian flag here on Independence Day",
+      "Named for its massive enclosing walls of red sandstone",
+      "Home to the Mughal emperors for nearly 200 years"
+    ],
+    "vr_available": true,
+    "category": "Fort"
+  },
+  {
+    "id": "qutub-minar",
+    "name": "Qutub Minar",
+    "location": "Delhi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Qutb_minar.jpg/800px-Qutb_minar.jpg",
+    "description": "The Qutub Minar is a minaret and 'victory tower' that forms part of the Qutb complex, a UNESCO World Heritage Site in the Mehrauli area of Delhi, India.",
+    "historical_facts": [
+      "Built in 1193 by Qutb-ud-din Aibak",
+      "Tallest brick minaret in the world (73 meters)",
+      "UNESCO World Heritage Site",
+      "Five distinct storeys with projecting balconies",
+      "Victory tower commemorating the beginning of Muslim rule in India"
+    ],
+    "vr_available": true,
+    "category": "Minaret"
+  },
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "location": "Karnataka",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Hampi_Virupaksha_Temple.jpg/800px-Hampi_Virupaksha_Temple.jpg",
+    "description": "Hampi is an ancient village in the south Indian state of Karnataka. It's dotted with numerous ruined temple complexes from the Vijayanagara Empire.",
+    "historical_facts": [
+      "Capital of the Vijayanagara Empire (14th-16th century)",
+      "UNESCO World Heritage Site",
+      "Over 1,600 surviving remains",
+      "Famous for its stone chariot and Virupaksha Temple",
+      "Once one of the richest cities in the world"
+    ],
+    "vr_available": true,
+    "category": "Ruins"
+  },
+  {
+    "id": "konark-sun-temple",
+    "name": "Konark Sun Temple",
+    "location": "Odisha",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Konark_Sun_Temple.jpg/800px-Konark_Sun_Temple.jpg",
+    "description": "The Konark Sun Temple is a 13th-century CE Sun temple at Konark about 35 kilometres northeast from Puri on the coastline of Odisha, India.",
+    "historical_facts": [
+      "Built in 1250 CE by King Narasimhadeva I",
+      "Designed as a huge chariot with 24 wheels",
+      "UNESCO World Heritage Site",
+      "Dedicated to the Sun God Surya",
+      "Famous for its intricate stone carvings"
+    ],
+    "vr_available": true,
+    "category": "Temple"
+  },
+  {
+    "id": "meenakshi-temple",
+    "name": "Meenakshi Amman Temple",
+    "location": "Madurai, Tamil Nadu",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Meenakshi_Temple_Gopuram.jpg/800px-Meenakshi_Temple_Gopuram.jpg",
+    "description": "Meenakshi Amman Temple is a historic Hindu temple located on the southern bank of the Vaigai River in the temple city of Madurai, Tamil Nadu, India.",
+    "historical_facts": [
+      "Dedicated to Goddess Meenakshi and Lord Sundareswarar",
+      "14 gopurams (towering gateways)",
+      "Rebuilt in the 16th-17th century",
+      "One of the most important temples in South India",
+      "Famous for its thousand-pillar hall"
+    ],
+    "vr_available": true,
+    "category": "Temple"
+  },
+  {
+    "id": "kedarnath",
+    "name": "Kedarnath Temple",
+    "location": "Uttarakhand",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Kedarnath_Temple_in_2013.jpg/800px-Kedarnath_Temple_in_2013.jpg",
+    "description": "Kedarnath Temple is a Hindu temple dedicated to Lord Shiva. Located on the Garhwal Himalayan range near the Mandakini river, Kedarnath is one of the 12 Jyotirlingas.",
+    "historical_facts": [
+      "One of the 12 Jyotirlingas of Lord Shiva",
+      "Built by Adi Shankaracharya in the 8th century",
+      "Part of the Char Dham pilgrimage",
+      "Located at 3,583 meters above sea level",
+      "Closed during winters due to heavy snowfall"
+    ],
+    "vr_available": true,
+    "category": "Temple"
+  },
+  {
+    "id": "ramappa-temple",
+    "name": "Ramappa Temple",
+    "location": "Telangana",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Ramappa_Temple_1.jpg/800px-Ramappa_Temple_1.jpg",
+    "description": "Ramappa Temple, also known as the Rudreshwara temple, is a Kakatiya style Hindu temple dedicated to the god Shiva, located in Palampet village, Telangana, India.",
+    "historical_facts": [
+      "Built in 1213 CE during the Kakatiya dynasty",
+      "UNESCO World Heritage Site",
+      "Named after its sculptor, Ramappa",
+      "Famous for floating bricks",
+      "Exquisite Kakatiya architecture"
+    ],
+    "vr_available": true,
+    "category": "Temple"
+  },
+  {
+    "id": "golden-temple",
+    "name": "Golden Temple (Harmandir Sahib)",
+    "location": "Amritsar, Punjab",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Golden_Temple_Amritsar.jpg/800px-Golden_Temple_Amritsar.jpg",
+    "description": "The Golden Temple is a gurdwara located in the city of Amritsar, Punjab, India. It is the preeminent spiritual site of Sikhism.",
+    "historical_facts": [
+      "Built in 1581 by Guru Arjan",
+      "Covered in gold leaf in the 19th century",
+      "Open to people of all faiths",
+      "Free langar (community kitchen) serves thousands daily",
+      "Most sacred site in Sikhism"
+    ],
+    "vr_available": true,
+    "category": "Gurdwara"
+  },
+  {
+    "id": "ajanta-ellora",
+    "name": "Ajanta & Ellora Caves",
+    "location": "Maharashtra",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Ajanta_Caves_%284096698026%29.jpg/800px-Ajanta_Caves_%284096698026%29.jpg",
+    "description": "The Ajanta and Ellora caves are ancient rock-cut cave complexes in Maharashtra, India. Ajanta contains Buddhist paintings and sculptures, while Ellora has Buddhist, Hindu, and Jain monuments.",
+    "historical_facts": [
+      "Ajanta: 2nd century BCE to 480 CE",
+      "Ellora: 600-1000 CE",
+      "UNESCO World Heritage Sites",
+      "Ajanta: 30 Buddhist caves with paintings",
+      "Ellora: 34 caves (Buddhist, Hindu, Jain)"
+    ],
+    "vr_available": true,
+    "category": "Caves"
+  },
+  {
+    "id": "india-gate",
+    "name": "India Gate",
+    "location": "Delhi",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/India_Gate_New_Delhi.jpg/800px-India_Gate_New_Delhi.jpg",
+    "description": "The India Gate is a war memorial located astride the Rajpath, on the eastern edge of the 'ceremonial axis' of New Delhi, formerly called Kingsway.",
+    "historical_facts": [
+      "Built in 1931",
+      "Designed by Edwin Lutyens",
+      "Memorial to 70,000 Indian soldiers who died in WWI",
+      "Amar Jawan Jyoti (eternal flame) added in 1971",
+      "42 meters tall archway"
+    ],
+    "vr_available": true,
+    "category": "Memorial"
+  },
+  {
+    "id": "mysore-palace",
+    "name": "Mysore Palace",
+    "location": "Karnataka",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Mysore_Palace_%28Amba_Vilasa%29.jpg/800px-Mysore_Palace_%28Amba_Vilasa%29.jpg",
+    "description": "The Mysore Palace, also known as Amba Vilas Palace, is a historical palace and a royal residence. It is located in Mysore, Karnataka.",
+    "historical_facts": [
+      "Current palace built in 1912",
+      "Designed by British architect Henry Irwin",
+      "Home of the Wadiyar dynasty",
+      "Illuminated with 97,000 light bulbs on Sundays",
+      "Indo-Saracenic architecture style"
+    ],
+    "vr_available": true,
+    "category": "Palace"
+  },
+  {
+    "id": "khajuraho",
+    "name": "Khajuraho Temples",
+    "location": "Madhya Pradesh",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Khajuraho_Lakshmana_Temple.jpg/800px-Khajuraho_Lakshmana_Temple.jpg",
+    "description": "The Khajuraho Group of Monuments are a group of Hindu and Jain temples in Chhatarpur district, Madhya Pradesh, India. They are famous for their nagara-style architectural symbolism and erotic sculptures.",
+    "historical_facts": [
+      "Built between 950-1050 CE by the Chandela dynasty",
+      "UNESCO World Heritage Site",
+      "Originally 85 temples, 25 survive today",
+      "Famous for intricate erotic sculptures",
+      "Nagara-style Hindu temple architecture"
+    ],
+    "vr_available": true,
+    "category": "Temple"
+  }
+]
+

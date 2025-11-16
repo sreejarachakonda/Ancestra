@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --pastel-beige: #F5E6D3;
+  --pastel-pink: #F8D7DA;
+  --pastel-brown: #D4A574;
+  --sandstone: #E8D5B7;
+  --soft-cream: #FFF8F0;
+  --muted-brown: #B8956A;
+  --heritage-gold: #D4AF37;
+  --text-dark: #4A4A4A;
+  --text-light: #6B6B6B;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, var(--soft-cream) 0%, var(--pastel-beige) 100%);
+  color: var(--text-dark);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Smooth animations */
+* {
+  transition: all 0.3s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--pastel-beige);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--pastel-brown);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-brown);
+}
+

@@ -1,0 +1,168 @@
+[
+  {
+    "id": "taj-mahal-quiz",
+    "heritage_id": "taj-mahal",
+    "title": "Taj Mahal Quiz",
+    "description": "Test your knowledge about the magnificent Taj Mahal",
+    "questions": [
+      {
+        "question": "Who commissioned the construction of the Taj Mahal?",
+        "options": ["Akbar", "Shah Jahan", "Aurangzeb", "Jahangir"],
+        "correct_answer": 1
+      },
+      {
+        "question": "The Taj Mahal was built in memory of which Mughal empress?",
+        "options": ["Jodha Bai", "Mumtaz Mahal", "Nur Jahan", "Roshanara Begum"],
+        "correct_answer": 1
+      },
+      {
+        "question": "In which year was the Taj Mahal completed?",
+        "options": ["1632", "1648", "1653", "1660"],
+        "correct_answer": 2
+      },
+      {
+        "question": "What material is primarily used in the construction of Taj Mahal?",
+        "options": ["Red Sandstone", "White Marble", "Granite", "Limestone"],
+        "correct_answer": 1
+      },
+      {
+        "question": "The Taj Mahal is located on the banks of which river?",
+        "options": ["Ganges", "Yamuna", "Narmada", "Godavari"],
+        "correct_answer": 1
+      }
+    ]
+  },
+  {
+    "id": "charminar-quiz",
+    "heritage_id": "charminar",
+    "title": "Charminar Quiz",
+    "description": "How well do you know Hyderabad's iconic monument?",
+    "questions": [
+      {
+        "question": "Who built the Charminar?",
+        "options": ["Quli Qutb Shah", "Aurangzeb", "Tipu Sultan", "Krishna Deva Raya"],
+        "correct_answer": 0
+      },
+      {
+        "question": "In which year was Charminar built?",
+        "options": ["1581", "1591", "1601", "1611"],
+        "correct_answer": 1
+      },
+      {
+        "question": "What do the four minarets of Charminar symbolize?",
+        "options": ["Four seasons", "Four directions", "First four caliphs of Islam", "Four elements"],
+        "correct_answer": 2
+      },
+      {
+        "question": "Charminar was built to commemorate what event?",
+        "options": ["Victory in battle", "End of a plague", "Birth of a prince", "Coronation"],
+        "correct_answer": 1
+      },
+      {
+        "question": "In which city is Charminar located?",
+        "options": ["Bangalore", "Chennai", "Hyderabad", "Mumbai"],
+        "correct_answer": 2
+      }
+    ]
+  },
+  {
+    "id": "red-fort-quiz",
+    "heritage_id": "red-fort",
+    "title": "Red Fort Quiz",
+    "description": "Test your knowledge about Delhi's historic Red Fort",
+    "questions": [
+      {
+        "question": "Which Mughal emperor commissioned the Red Fort?",
+        "options": ["Akbar", "Jahangir", "Shah Jahan", "Aurangzeb"],
+        "correct_answer": 2
+      },
+      {
+        "question": "The Red Fort gets its name from:",
+        "options": ["Red colored paint", "Red sandstone walls", "Red flags", "Red tiles"],
+        "correct_answer": 1
+      },
+      {
+        "question": "On which day does the Prime Minister hoist the flag at Red Fort?",
+        "options": ["Republic Day", "Independence Day", "Gandhi Jayanti", "Diwali"],
+        "correct_answer": 1
+      },
+      {
+        "question": "The Red Fort was the residence of Mughal emperors for how many years?",
+        "options": ["100 years", "150 years", "200 years", "250 years"],
+        "correct_answer": 2
+      },
+      {
+        "question": "When was Red Fort declared a UNESCO World Heritage Site?",
+        "options": ["1983", "1993", "2003", "2013"],
+        "correct_answer": 0
+      }
+    ]
+  },
+  {
+    "id": "hampi-quiz",
+    "heritage_id": "hampi",
+    "title": "Hampi Quiz",
+    "description": "Explore your knowledge about the Vijayanagara Empire's capital",
+    "questions": [
+      {
+        "question": "Hampi was the capital of which empire?",
+        "options": ["Chola Empire", "Vijayanagara Empire", "Pallava Empire", "Chalukya Empire"],
+        "correct_answer": 1
+      },
+      {
+        "question": "Hampi is located in which state?",
+        "options": ["Tamil Nadu", "Karnataka", "Andhra Pradesh", "Kerala"],
+        "correct_answer": 1
+      },
+      {
+        "question": "Which famous temple in Hampi is dedicated to Lord Shiva?",
+        "options": ["Vitthala Temple", "Virupaksha Temple", "Lotus Temple", "Meenakshi Temple"],
+        "correct_answer": 1
+      },
+      {
+        "question": "Hampi is famous for its:",
+        "options": ["Stone chariot", "Golden chariot", "Wooden chariot", "Bronze chariot"],
+        "correct_answer": 0
+      },
+      {
+        "question": "Approximately how many surviving remains are there in Hampi?",
+        "options": ["800", "1200", "1600", "2000"],
+        "correct_answer": 2
+      }
+    ]
+  },
+  {
+    "id": "konark-quiz",
+    "heritage_id": "konark-sun-temple",
+    "title": "Konark Sun Temple Quiz",
+    "description": "Test your knowledge about the Sun Temple of Konark",
+    "questions": [
+      {
+        "question": "The Konark Sun Temple is designed as a:",
+        "options": ["Pyramid", "Chariot", "Palace", "Fortress"],
+        "correct_answer": 1
+      },
+      {
+        "question": "How many wheels does the Konark Sun Temple chariot have?",
+        "options": ["12", "18", "24", "30"],
+        "correct_answer": 2
+      },
+      {
+        "question": "Which king built the Konark Sun Temple?",
+        "options": ["Narasimhadeva I", "Ashoka", "Krishna Deva Raya", "Raja Raja Chola"],
+        "correct_answer": 0
+      },
+      {
+        "question": "The Konark Sun Temple is dedicated to:",
+        "options": ["Lord Vishnu", "Sun God Surya", "Lord Shiva", "Goddess Durga"],
+        "correct_answer": 1
+      },
+      {
+        "question": "Konark Sun Temple is located in which state?",
+        "options": ["West Bengal", "Odisha", "Bihar", "Jharkhand"],
+        "correct_answer": 1
+      }
+    ]
+  }
+]
+
